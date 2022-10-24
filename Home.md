@@ -1,1 +1,1 @@
-Welcome to the op-course-notes wiki!
+Notes wiki!
