@@ -2,7 +2,7 @@ Notes wiki!
 
 # Table of contents
 
-**this is bold**
+**Table of contents**
 
 [Read 1](https://github.com/prestonc4/op-course-notes/wiki/Lab-01)
 
