@@ -4,7 +4,7 @@ Notes wiki!
 
 **this is bold**
 
-[Read 1]()
+[Read 1](https://github.com/prestonc4/op-course-notes.wiki.git)
 [Read 2]()
 [Read 3]()
 [Read 4]()
